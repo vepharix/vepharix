@@ -1,21 +1,23 @@
-[![Vepharix · Applied mathematics, medical AI and information retrieval. Gold edges trace the nine dependencies involving machine learning.](assets/fields.svg)](https://github.com/vepharix/KnowledgeGalaxy)
+[![Vepharix · Gold lines trace nine dependencies involving machine learning.](assets/fields.svg)](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
 
-I’m Zhe Gao. I study AI in Medicine at Nanyang Technological University in Singapore. I build tools for exploring how ideas depend on one another, and I study what gets lost when we judge a model by a single score.
+**English** · [中文](https://github.com/vepharix/vepharix/blob/main/README.zh-CN.md) · [How to read the map](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
+
+I’m **Zhe Gao**, an applied mathematics graduate studying AI in Medicine at Nanyang Technological University, Singapore. I build maps of mathematical ideas and work on medical prediction and conversational search.
 
 ### Two maps of knowledge
 
-**[Human Knowledge Galaxy](https://github.com/vepharix/KnowledgeGalaxy)** · What would you study before machine learning?  
-The original map above places machine learning under AI and traces its prerequisites across disciplines. The newer version lets you search by course number or topic, then follow the connections in either direction. [Explore the original 150 fields](https://github.com/vepharix/KnowledgeGalaxy/blob/main/data/fields.json)
+**[Human Knowledge Galaxy](https://github.com/vepharix/KnowledgeGalaxy)**  
+Machine learning belongs to AI, yet its foundations sit across mathematics. I separated field membership from prerequisites so you can change a field’s parent without moving it on the map. The public map covers 150 fields. [Nine connections](https://github.com/vepharix/KnowledgeGalaxy/blob/main/assets/dependencies.svg) highlight four foundations of machine learning and five fields that draw on it.
 
-**[Math Galaxy](https://github.com/vepharix/KnowledgeGalaxy/tree/codex/lean-math-galaxy)** · What goes into a proof that √2 is irrational?  
-I trace dependencies in Lean’s mathlib and map them to mathematical concepts. Comparing several proofs helps separate the machinery they share from the ideas specific to each proof. [Inspect the proof routes](https://github.com/vepharix/KnowledgeGalaxy/blob/codex/lean-math-galaxy/data/mathematics/proof-routes/basic-proofs.json)
+**[Math Galaxy](https://github.com/vepharix/KnowledgeGalaxy/tree/codex/lean-math-galaxy)**  
+Which facts about integers help prove that √2 is irrational? I trace references through Lean’s mathlib and map them to concepts. Comparing **14 proofs** helps identify the machinery they share. [Compare √2 and the infinitude of primes](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md#what-does-a-proof-depend-on)
 
 ### Selected experiments
 
 **[Forecasting hospital stays](https://github.com/vepharix/MachineLearingOfMedicine)**  
-On 1,775 held-out admissions, the model with the lowest per-patient error underestimated total remaining bed-days by **25.6%**. Switching to a corrected ridge model reduced the shortfall to **0.71%** and raised mean absolute error from 6.68 to 7.22 days. [Compare the models](https://github.com/vepharix/MachineLearingOfMedicine/tree/main/Experiments/06_remaining_length_of_stay)
+The model with the lowest per-admission error underestimated total bed demand by **25.60%** on 1,775 held-out admissions. A corrected ridge model brought the shortfall down to **0.71%**, while mean absolute error rose from 6.68 to 7.22 days per admission. [Compare the models](https://github.com/vepharix/MachineLearingOfMedicine/tree/main/Experiments/06_remaining_length_of_stay)
 
 **[Conversational search over 50,000 products](https://github.com/vepharix/techjam-conversational-search)**  
-“Black running shoes.” Then, “Actually, white and casual.” Our offline agent keeps the product category, replaces the outdated preferences and reranks the candidates. The target appeared in the top ten within ten turns in **1,985 of 2,000** development sessions. [See the search policy](https://github.com/vepharix/techjam-conversational-search/blob/main/starter/agent.py)
+“Black running shoes.” Then, “Actually, white and casual.” Our offline agent keeps the category, updates the preferences and reranks the candidates. Within ten turns, the target reached the top ten in **1,985 of 2,000 development sessions**. [Follow the retrieval pipeline](https://github.com/vepharix/techjam-conversational-search/blob/main/shopping_copilot/core/pipeline.py)
 
-[Blend Mode Function Atlas](https://github.com/vepharix/blend-mode-function-atlas) · Swap the two layers and Overlay becomes Hard Light. Explore the symmetry across 17 blend modes.
+[Blend Mode Function Atlas](https://github.com/vepharix/blend-mode-function-atlas) · Swap the layers and Overlay becomes Hard Light. Explore 17 blend modes as functions of two pixels.
