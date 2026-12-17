@@ -1,8 +1,8 @@
-[![Vepharix · 金色连线标出机器学习与其他九个领域的直接依赖关系](assets/fields.svg)](https://github.com/vepharix/KnowledgeGalaxy)
+[![Vepharix · 金色连线标出机器学习与其他九个领域的直接依赖关系](assets/fields.svg)](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
 
-[English](https://github.com/vepharix) · **中文**
+[English](https://github.com/vepharix) · **中文** · [星图导读（英文）](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
 
-我是高喆，在新加坡南洋理工大学读医学人工智能硕士。本科读应用数学时，我经常想，学一个概念之前，究竟要先懂哪些东西？后来我把这个问题做成了两张星图。
+我是高喆，在新加坡南洋理工大学读医学人工智能硕士。我的本科专业是应用数学。下面两张星图从不同角度展示了一个概念依赖哪些先前的知识。
 
 ### 两张知识星图
 
