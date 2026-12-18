@@ -6,20 +6,18 @@
 
 ### 两张知识星图
 
-**[Human Knowledge Galaxy · 人类知识星图](https://github.com/vepharix/KnowledgeGalaxy)**
+**[Human Knowledge Galaxy · 人类知识星图](https://github.com/vepharix/HumanKnowledgeGalaxy)**
 
-机器学习属于人工智能，学它却要先接触线性代数、概率论、统计学和优化。为了在同一张图里表达这两层意思，我把学科归属和知识依赖分开建模。公开版收录了 150 个领域，横幅里的金线标出了机器学习的四个基础领域和五个应用方向。[查看九条连线](https://github.com/vepharix/KnowledgeGalaxy/blob/main/assets/dependencies.svg)
+机器学习属于人工智能，学它却要先接触线性代数、概率论、统计学和优化。为了在同一张图里表达这两层意思，我把学科归属和知识依赖分开建模。新版支持中英文检索和课程号查询。横幅取自最初的 150 个领域，金线标出了机器学习的四个基础领域和五个应用方向。[查看九条连线](https://github.com/vepharix/vepharix/blob/main/assets/dependencies.svg)
 
-**[Math Galaxy · 数学星图](https://github.com/vepharix/KnowledgeGalaxy/tree/codex/lean-math-galaxy)**
+**[Math Galaxy · 数学星图](https://github.com/vepharix/MathGalaxy)**
 
-证明 √2 是无理数，要用到哪些整数的性质？我从 Lean 的 mathlib 中追踪证明引用的声明，再把它们映射到数学概念。比较 14 个定理的证明，可以降低大量证明共用的基础工具在图中的权重。[从根号 2 和素数无穷的证明看起](https://github.com/vepharix/KnowledgeGalaxy/blob/codex/lean-math-galaxy/data/mathematics/proof-routes/basic-proofs.json#L7-L12)
+证明 √2 是无理数，要用到哪些整数的性质？我从 Lean 的 mathlib 中追踪证明引用的声明，再把它们映射到数学概念。比较 29 条证明路径，可以降低大量证明共用的基础工具在图中的权重。[从根号 2 和素数无穷的证明看起](https://github.com/vepharix/MathGalaxy/blob/main/data/mathematics/proof-routes/basic-proofs.json#L8-L25)
 
 ### 两个实验
 
-**[预测住院时长](https://github.com/vepharix/MachineLearingOfMedicine)**  
-给患者估计还要住几天，和给医院估计一共需要多少床日，会选出不同的模型。在包含 1,775 次住院记录的独立测试集上，换用经过校正的岭回归后，总床日的低估幅度从 **25.60% 降至 0.71%**，每次住院的平均绝对误差却从 6.68 天增加到 7.22 天。[查看实验设计与分组结果](https://github.com/vepharix/MachineLearingOfMedicine/tree/main/Experiments/06_remaining_length_of_stay)
+**[药物重定位与图文检索](https://github.com/vepharix/drug-repurposing)**  
+在 Hetionet 上，按疾病共享的基因来推荐已有治疗药物，检索效果超过了图文融合模型。保持每个节点的连接数不变，随机重连疾病和基因后，基因迁移方法的平均精度均值（mAP）从 **0.2383 降至 0.1293**。实验衡量的是已记录治疗关系的检索能力。[查看对照实验](https://github.com/vepharix/drug-repurposing/blob/main/results/README.md)
 
 **[五万件商品的多轮对话检索](https://github.com/vepharix/techjam-conversational-search)**  
-用户先说“黑色跑鞋”，接着改口“还是白色的，休闲一点”。我们的离线检索系统保留“鞋”这个品类，更新颜色和用途，再给候选商品重新排序。在 开发集的 2,000 次会话中，有 **1,985 次**在十轮对话内将目标商品排进前十。[查看检索流程](https://github.com/vepharix/techjam-conversational-search/blob/main/shopping_copilot/core/pipeline.py)
-
-[混合模式函数图谱](https://github.com/vepharix/blend-mode-function-atlas) · 把上下两层交换，叠加就变成了强光。用 17 组函数图观察图层混合的数学规律。
+用户先说“黑色跑鞋”，接着改口“还是白色的，休闲一点”。我们的离线检索系统保留“鞋”这个品类，更新颜色和用途，再给候选商品重新排序。在开发集的 2,000 次会话中，有 **1,985 次**在十轮对话内将目标商品排进前十。[查看检索流程](https://github.com/vepharix/techjam-conversational-search/blob/main/shopping_copilot/core/pipeline.py)
