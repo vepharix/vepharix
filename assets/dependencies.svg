@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 370" width="1120" height="370" role="img">
+<title>The nine direct knowledge dependencies involving machine learning</title>
+<desc>Four foundations on the left feed into machine learning. The five fields on the right draw on machine learning in this curated graph.</desc>
+<rect fill="#0f1c2e" width="1120" height="370" rx="12"/>
+<g font-family="Consolas,monospace" font-size="17" letter-spacing="2.8">
+<text fill="#98dcd6" x="44" y="52">FOUNDATIONS</text><text fill="#ffcc8b" x="761" y="52">DEPENDENT FIELDS</text></g>
+<path d="M44 71H328 M761 71H1076" stroke="#385169"/>
+<g fill="none" stroke="#436278" stroke-width="1">
+<circle cx="508" cy="206" r="145" stroke-dasharray="2 7"/>
+<circle cx="508" cy="206" r="128"/>
+<circle cx="508" cy="206" r="115" stroke-dasharray="2 5"/>
+</g>
+<path d="M271 116.0 C340 116.0 331 206 392 206" stroke="#79d8cf" stroke-width="2" fill="none"/>
+<circle cx="271" cy="116.0" r="4" fill="#79d8cf"/>
+<text x="44" y="123.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Probability Theory</text>
+<path d="M271 176.0 C340 176.0 331 206 392 206" stroke="#79d8cf" stroke-width="2" fill="none"/>
+<circle cx="271" cy="176.0" r="4" fill="#79d8cf"/>
+<text x="44" y="183.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Statistics</text>
+<path d="M271 236.0 C340 236.0 331 206 392 206" stroke="#79d8cf" stroke-width="2" fill="none"/>
+<circle cx="271" cy="236.0" r="4" fill="#79d8cf"/>
+<text x="44" y="243.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Optimization</text>
+<path d="M271 296.0 C340 296.0 331 206 392 206" stroke="#79d8cf" stroke-width="2" fill="none"/>
+<circle cx="271" cy="296.0" r="4" fill="#79d8cf"/>
+<text x="44" y="303.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Linear Algebra</text>
+<path d="M624 206 C675 206 675 110.0 727 110.0" stroke="#f7c07b" stroke-width="2" fill="none"/>
+<circle cx="727" cy="110.0" r="4" fill="#f7c07b"/>
+<text x="761" y="117.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Deep Learning</text>
+<path d="M624 206 C675 206 675 158.0 727 158.0" stroke="#f7c07b" stroke-width="2" fill="none"/>
+<circle cx="727" cy="158.0" r="4" fill="#f7c07b"/>
+<text x="761" y="165.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Computer Vision</text>
+<path d="M624 206 C675 206 675 206.0 727 206.0" stroke="#f7c07b" stroke-width="2" fill="none"/>
+<circle cx="727" cy="206.0" r="4" fill="#f7c07b"/>
+<text x="761" y="213.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Modern NLP</text>
+<path d="M624 206 C675 206 675 254.0 727 254.0" stroke="#f7c07b" stroke-width="2" fill="none"/>
+<circle cx="727" cy="254.0" r="4" fill="#f7c07b"/>
+<text x="761" y="261.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Robotics</text>
+<path d="M624 206 C675 206 675 302.0 727 302.0" stroke="#f7c07b" stroke-width="2" fill="none"/>
+<circle cx="727" cy="302.0" r="4" fill="#f7c07b"/>
+<text x="761" y="309.0" font-size="22" font-family="Segoe UI,Arial,sans-serif" fill="#e3edf3">Computational Neuroscience</text>
+<path d="M388 200L396 206L388 212M672 200L680 206L672 212" stroke="#e8f1ee" fill="none" stroke-width="2.4"/>
+<circle cx="508" cy="206" r="99" fill="#192e44" stroke="#92c6cb"/>
+<g text-anchor="middle" font-family="Georgia,serif" fill="#fff6e5" font-size="34"><text x="508" y="200">Machine</text><text x="508" y="239">Learning</text></g>
+</svg>
