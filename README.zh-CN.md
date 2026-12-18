@@ -1,14 +1,8 @@
-[![Vepharix · 金色连线标出机器学习与其他九个领域的直接依赖关系](assets/fields.svg)](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
+![Vepharix](assets/fields.svg)
 
-[English](https://github.com/vepharix) · **中文** · [星图导读（英文）](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
+[English](https://github.com/vepharix) · **中文**
 
-我是高喆，在新加坡南洋理工大学读医学人工智能硕士。我的本科专业是应用数学。下面这张星图展示了一个领域依赖哪些先前的知识。
-
-### 知识星图
-
-**[Human Knowledge Galaxy · 人类知识星图](https://github.com/vepharix/HumanKnowledgeGalaxy)**
-
-机器学习属于人工智能，学它却要先接触线性代数、概率论、统计学和优化。为了在同一张图里表达这两层意思，我把学科归属和知识依赖分开建模。新版支持中英文检索和课程号查询。横幅取自最初的 150 个领域，金线标出了机器学习的四个基础领域和五个应用方向。[查看九条连线](https://github.com/vepharix/vepharix/blob/main/assets/dependencies.svg)
+我是高喆，在新加坡南洋理工大学读医学人工智能硕士。我的本科专业是应用数学。做过生物医学检索和多轮对话检索的项目。
 
 ### 两个实验
 

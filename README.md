@@ -1,13 +1,8 @@
-[![Vepharix · Gold lines trace nine dependencies involving machine learning.](assets/fields.svg)](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
+![Vepharix](assets/fields.svg)
 
-**English** · [中文](https://github.com/vepharix/vepharix/blob/main/README.zh-CN.md) · [How to read the map](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
+**English** · [中文](https://github.com/vepharix/vepharix/blob/main/README.zh-CN.md)
 
-I’m **Zhe Gao**, an applied mathematics graduate studying AI in Medicine at Nanyang Technological University, Singapore. I build maps of knowledge and work on biomedical retrieval and conversational search.
-
-### A map of knowledge
-
-**[Human Knowledge Galaxy](https://github.com/vepharix/HumanKnowledgeGalaxy)**  
-Machine learning belongs to AI, yet its foundations sit across mathematics. I separated field membership from prerequisites so you can change a field’s parent without moving it on the map. The new viewer supports bilingual topic and course search. In the original 150-field map, [nine connections](https://github.com/vepharix/vepharix/blob/main/assets/dependencies.svg) highlight four foundations of machine learning and five fields that draw on it.
+I’m **Zhe Gao**, an applied mathematics graduate studying AI in Medicine at Nanyang Technological University, Singapore. I work on biomedical retrieval and conversational search.
 
 ### Selected experiments
 
