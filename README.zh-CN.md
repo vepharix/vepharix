@@ -2,17 +2,13 @@
 
 [English](https://github.com/vepharix) · **中文** · [星图导读（英文）](https://github.com/vepharix/vepharix/blob/main/GALAXIES.md)
 
-我是高喆，在新加坡南洋理工大学读医学人工智能硕士。我的本科专业是应用数学。下面两张星图从不同角度展示了一个概念依赖哪些先前的知识。
+我是高喆，在新加坡南洋理工大学读医学人工智能硕士。我的本科专业是应用数学。下面这张星图展示了一个领域依赖哪些先前的知识。
 
-### 两张知识星图
+### 知识星图
 
 **[Human Knowledge Galaxy · 人类知识星图](https://github.com/vepharix/HumanKnowledgeGalaxy)**
 
 机器学习属于人工智能，学它却要先接触线性代数、概率论、统计学和优化。为了在同一张图里表达这两层意思，我把学科归属和知识依赖分开建模。新版支持中英文检索和课程号查询。横幅取自最初的 150 个领域，金线标出了机器学习的四个基础领域和五个应用方向。[查看九条连线](https://github.com/vepharix/vepharix/blob/main/assets/dependencies.svg)
-
-**[Math Galaxy · 数学星图](https://github.com/vepharix/MathGalaxy)**
-
-证明 √2 是无理数，要用到哪些整数的性质？我从 Lean 的 mathlib 中追踪证明引用的声明，再把它们映射到数学概念。比较 29 条证明路径，可以降低大量证明共用的基础工具在图中的权重。[从根号 2 和素数无穷的证明看起](https://github.com/vepharix/MathGalaxy/blob/main/data/mathematics/proof-routes/basic-proofs.json#L8-L25)
 
 ### 两个实验
 
